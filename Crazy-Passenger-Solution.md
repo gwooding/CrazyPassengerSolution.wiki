@@ -6,4 +6,6 @@ For the coding solution, I adopted a brute force approach, testing a large sampl
 
 I wasn't happy with this and came up with my own mathematical proof for why the answer is always a half, regardless of how many passengers their are.
 
+![Alt text](https://github.com/gwooding/CrazyPassengerSolution/proof.png)
+
  
